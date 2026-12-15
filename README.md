@@ -63,7 +63,7 @@ Portland,Salem,I-5S,47
 1. Clone or download this repository
 2. Navigate to the project directory:
    ```bash
-   cd Assignment3_Graphs
+   cd oregon-pathfinder
    ```
 
 ## Usage
