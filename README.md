@@ -1,4 +1,4 @@
-# Project 2: Oregon Pathfinder 🗺️
+Oregon Pathfinder 🗺️
 
 A Python program that implements and compares three fundamental pathfinding algorithms: Dijkstra's, Greedy Best-First Search, and A* (A-Star). It uses real Oregon highway data to find routes and analyzes algorithm performance.
 
