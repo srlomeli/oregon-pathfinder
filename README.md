@@ -5,7 +5,7 @@ A Python program that implements and compares three fundamental pathfinding algo
 ## Project Structure
 
 ```
-Assignment3_Graphs/
+oregon-pathfinder/
 ├── data/
 │   ├── graph.txt           # Old graph data (unused)
 │   ├── graph_v2.txt        # Oregon highway network data (edges)
